@@ -1,0 +1,1 @@
+[下载文件](https://github.com/605333616/Text-Expansion-Program-Based-on-DeepSeek/blob/main/dist/dm.exe)
